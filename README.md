@@ -1,4 +1,4 @@
-Ball Adventure – Java Game
+## Ball Adventure – Java Game
 
 ## Project Overview
 Ball Adventure is a 2D Java-based game developed. The game provides an interactive gaming experience through different gameplay modes, allowing players to explore challenges and test their skills.
@@ -22,8 +22,6 @@ Ball Adventure is a 2D Java-based game developed. The game provides an interacti
 - GUI Framework: Java Swing
 - Graphics: Java AWT
 
-
-
 ## How to Run
 1. Clone or download this repository.
 2. Open the project in a Java-supported IDE.
@@ -44,6 +42,5 @@ Ball Adventure is a 2D Java-based game developed. The game provides an interacti
 Software Engineering Student  
 SZABIST University – Islamabad Campus
 
----
 
 *Developed as an academic project for the Software Construction and Development (SCD) Lab.*
